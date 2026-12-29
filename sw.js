@@ -1,5 +1,5 @@
 /* Keeps the app working offline. Raise VERSION whenever you change any file except index.html. */
-const VERSION = 'fresh-roll-2';
+const VERSION = 'fresh-roll-3';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())
